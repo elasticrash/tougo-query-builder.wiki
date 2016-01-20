@@ -20,7 +20,9 @@ parameter: string : where expression (or string command)
 * function **insertinto**  
 parameters: string | array | array : table name | column names | column values
 * function **insertintowithoutputid**  
+parameters: string | array | array | string : table name | column names | column values | primary key column name
 * function **update**  
+parameters: string | array | array : table name | column names | column values
 * function **delete**  
 * function **groupby**  
 * function **union**  
