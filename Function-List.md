@@ -6,7 +6,7 @@ First you need to initialize the function with "new" so as to get a new empty ob
 var Constructor = require('tougo-query-builder');
 var qb = new Constructor;
 ```
-## root function functions
+## root function collection
 * function **select**   
 parameter: string : name of parameters you need to select
 * function **from**  
@@ -37,12 +37,16 @@ parameters: string | array | array : table name | column names | column values
 * function **take**  
 * function **skip**  
 
-## string function functions
+## alter function collection
+* function **addcolumn**  
+* function **removecolumn**  
+
+## string function collection
 * function **startswith**  
 * function **endswith**  
 * function **contains**  
 
-## spatial function functions
+## spatial function collection
 * function **GeomFromEWKT**  
 * function **GeomFromText**  
 * function **AsText**  
